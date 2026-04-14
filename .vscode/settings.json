@@ -1,0 +1,67 @@
+{
+  // 配置语言文件关联
+  "files.associations": {
+    "pages.json": "jsonc", // pages.json 可以写注释
+    "manifest.json": "jsonc" // manifest.json 可以写注释
+  },
+  // 代码格式化
+  "prettier.enable": false, // 关闭 Prettier 的格式化功能，避免与其他格式化工具冲突
+  "editor.formatOnSave": false, // 关闭保存时自动格式化，避免与其他格式化工具冲突
+  "editor.defaultFormatter": "dbaeumer.vscode-eslint", // 强制 ESLint 作为格式化器
+
+  // 代码自动修复
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.organizeImports": "explicit" // 自动整理导入
+  },
+  // 关闭 Vue 模板中的内联提示，避免提示过多干扰开发
+  "vue.inlayHints.inlineHandlerLeading": false,
+
+  // 开启 eslint 校验
+  "eslint.useFlatConfig": true,
+  "eslint.validate": [
+    "javascript",
+    "typescript",
+    "vue",
+    "html",
+    "json",
+    "jsonc",
+    "css",
+    "scss"
+  ],
+
+  // 单词检查
+  "cSpell.words": [
+    "alova",
+    "Aplipay",
+    "attributify",
+    "automator",
+    "chooseavatar",
+    "climblee",
+    "commitlint",
+    "dcloudio",
+    "eslintcache",
+    "iconfont",
+    "kuaishou",
+    "nativeplugins",
+    "oxlint",
+    "qrcode",
+    "quickapp",
+    "refresherrefresh",
+    "scrolltolower",
+    "stacktracey",
+    "stylelintcache",
+    "tabbar",
+    "Toutiao",
+    "uniapp",
+    "unibest",
+    "unocss",
+    "uview",
+    "uvui",
+    "VITE",
+    "Wechat",
+    "WechatMiniprogram",
+    "wechatwebdevtools",
+    "Weixin"
+  ]
+}
